@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>C# &amp; .NET Engineering Studio &#x2014; ShipSharp</title>
+    <meta name="description" content="ShipSharp builds desktop utilities, Android/.NET tools, and web applications in modern C#&#x2014;led directly by Kelenna Kennedy Okere." />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="ShipSharp" />
+    <meta property="og:title" content="C# &amp; .NET Engineering Studio &#x2014; ShipSharp" />
+    <meta property="og:description" content="ShipSharp builds desktop utilities, Android/.NET tools, and web applications in modern C#&#x2014;led directly by Kelenna Kennedy Okere." />
+    <meta property="og:image" content="http://127.0.0.1:5089/apple-touch-icon.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="C# &amp; .NET Engineering Studio &#x2014; ShipSharp" />
+    <meta name="twitter:description" content="ShipSharp builds desktop utilities, Android/.NET tools, and web applications in modern C#&#x2014;led directly by Kelenna Kennedy Okere." />
+    <meta name="twitter:image" content="http://127.0.0.1:5089/apple-touch-icon.png" />
+
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="/css/tailwind.css" />
+    <link rel="stylesheet" href="/css/site.css" />
+</head>
+<body data-view-mode="client" data-worker-url="https://shipsharp-edge.shipsharp-net-visitors.workers.dev" data-base-path="/" class="min-h-screen flex flex-col bg-[#0A0B0D] text-[#F3F4F6] selection:bg-[#38BDF8]/20 selection:text-[#38BDF8]">
+    <div b-3ht0gnpg8m id="scroll-progress-bar" aria-hidden="true"></div>
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('shipsharp_view_mode');
+                if (saved === 'dev' || saved === 'client') {
+                    document.body.setAttribute('data-view-mode', saved);
+                }
+            } catch (e) {}
+        })();
+    </script>
+
+    
+<header class="ship-navbar sticky top-0 z-40">
+    <div class="max-w-[1200px] mx-auto px-4 sm:px-6 h-full flex items-center justify-between gap-4">
+        <a href="#top" class="font-display text-lg font-bold tracking-tight text-[#F3F4F6] shrink-0">
+            ShipSharp
+        </a>
+
+        <div class="flex items-center gap-6 sm:gap-8">
+            <nav class="hidden md:flex items-center gap-7 text-sm text-[#9CA3AF]">
+                <a href="#work" class="hover:text-[#F3F4F6] transition-colors duration-150">Work</a>
+                <a href="#services" class="hover:text-[#F3F4F6] transition-colors duration-150">Services</a>
+                <a href="#commission" class="hover:text-[#F3F4F6] transition-colors duration-150">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <div class="view-toggle" role="group" aria-label="View mode toggle">
+                    <button type="button" class="view-toggle-btn is-active" data-set-view="client" aria-pressed="true">Client</button>
+                    <button type="button" class="view-toggle-btn" data-set-view="dev" aria-pressed="false">Dev</button>
+                </div>
+                <a href="#commission" class="btn-primary hidden sm:inline-flex items-center px-3.5 py-2 text-xs whitespace-nowrap">
+                    Start a project
+                </a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main id="top" class="flex-1">
+    <!-- ASYMMETRIC HERO (60 / 40 SPLIT) -->
+    <section class="py-14 sm:py-20 px-4 sm:px-6 border-b border-[#22262E]">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+            <div class="lg:col-span-7 space-y-6">
+                <h1 class="font-display font-bold text-[#F3F4F6] leading-[1.05]"
+                    style="font-size: clamp(2.35rem, 4.8vw, 3.85rem);">
+                    We engineer C# &amp; .NET software that ships.
+                </h1>
+
+                <p class="prose-measure text-[17px] text-[#9CA3AF] leading-[1.6]">
+                    ShipSharp builds desktop utilities, Android/.NET tools, and web applications in modern C#&#x2014;led directly by Kelenna Kennedy Okere.
+                </p>
+
+                <div class="pt-1 flex flex-wrap items-center gap-6">
+                    <a href="#commission" class="btn-primary px-5 py-3 text-sm inline-flex items-center">
+                        Commission a build
+                    </a>
+                        <a href="https://github.com/IllYsBuildingIt" target="_blank" rel="noopener noreferrer"
+                           class="font-mono-tech text-[#CBD5E1] hover:text-[#F3F4F6] transition-colors duration-150">
+                            View GitHub -&gt;
+                        </a>
+                </div>
+
+                <!-- Delivery Cadence Strip -->
+                <div class="pt-6 grid grid-cols-1 sm:grid-cols-3 border border-[#22262E] divide-y sm:divide-y-0 sm:divide-x divide-[#22262E] bg-[#111317]">
+                    <div class="p-4">
+                        <div class="font-mono-tech text-[#F3F4F6]">01 // Scope</div>
+                        <div class="text-sm text-[#9CA3AF] mt-1">Fixed deliverables &amp; schema before code starts.</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="font-mono-tech text-[#F3F4F6]">02 // Drydock</div>
+                        <div class="text-sm text-[#9CA3AF] mt-1">Working staging builds you can inspect early.</div>
+                    </div>
+                    <div class="p-4">
+                        <div class="font-mono-tech text-[#F3F4F6]">03 // Handoff</div>
+                        <div class="text-sm text-[#9CA3AF] mt-1">Clean repo, migrations &amp; runbook included.</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dual-Mode Studio Dossier -->
+            <div class="lg:col-span-5">
+                <!-- Client View: Studio Index -->
+                <div class="client-only bg-[#111317] border border-[#22262E]">
+                    <div class="px-5 py-3 border-b border-[#22262E] flex items-center justify-between">
+                        <span class="font-mono-tech text-[#F3F4F6]">Studio Index</span>
+                        <span class="font-mono-tech text-[#9CA3AF]">Akure, NG</span>
+                    </div>
+
+                    <dl class="divide-y divide-[#22262E]">
+                        <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                            <dt class="font-mono-tech text-[#9CA3AF]">Availability</dt>
+                            <dd class="flex items-center gap-2 text-sm text-[#F3F4F6]">
+                                <span class="w-2 h-2 inline-block bg-[#22C55E]" aria-hidden="true"></span>
+                                <span>Available for new builds</span>
+                            </dd>
+                        </div>
+
+                        <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                            <dt class="font-mono-tech text-[#9CA3AF]">Core Stack</dt>
+                            <dd class="font-mono-tech text-[#F3F4F6]">.NET / ASP.NET Core / SQL</dd>
+                        </div>
+
+                        <div class="px-5 py-3.5 flex items-center justify-between gap-4">
+                            <dt class="font-mono-tech text-[#9CA3AF]">Shipped / Active</dt>
+                            <dd class="font-mono-tech text-[#F3F4F6]">3 Shipped &bull; 3 Drydock</dd>
+                        </div>
+
+                        <div class="px-5 py-4 space-y-2.5">
+                            <div class="flex items-center justify-between gap-4">
+                                <span class="font-mono-tech text-[#9CA3AF]">In Drydock</span>
+                                    <span class="font-mono-tech text-[#38BDF8]">85%</span>
+                            </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between gap-2 text-sm">
+                                        <button type="button" data-open-project="4"
+                                                class="text-[#F3F4F6] hover:text-[#38BDF8] text-left font-medium cursor-pointer transition-colors duration-150">
+                                            GameModeFreezer (MGRSGDF)
+                                        </button>
+                                        <span class="font-mono-tech text-[#9CA3AF]">Tools</span>
+                                    </div>
+                                    <div class="tick-meter">
+                                        <div class="tick-meter-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Dev View: Live Runtime Manifest + Diagnostic Probe -->
+                <div class="dev-only bg-[#111317] border border-[#22262E]">
+                    <div class="px-5 py-3 border-b border-[#22262E] flex items-center justify-between">
+                        <span class="font-mono-tech text-[#38BDF8]">ShipSharp.csproj // Live Host</span>
+                        <span class="font-mono-tech text-[#22C55E]">SSR 41.7ms</span>
+                    </div>
+
+                    <div class="p-5 font-mono text-xs space-y-2 border-b border-[#22262E] bg-[#0A0B0D]">
+                        <div class="text-[#9CA3AF]">&lt;<span class="text-[#38BDF8]">TargetFramework</span>&gt;net10.0&lt;/<span class="text-[#38BDF8]">TargetFramework</span>&gt;</div>
+                        <div class="text-[#9CA3AF]">&lt;<span class="text-[#38BDF8]">Database</span>&gt;EF Core + SQLite&lt;/<span class="text-[#38BDF8]">Database</span>&gt;</div>
+                        <div class="text-[#9CA3AF]">&lt;<span class="text-[#38BDF8]">Operator</span>&gt;Akure, NG&lt;/<span class="text-[#38BDF8]">Operator</span>&gt;</div>
+                            <div class="text-[#9CA3AF]">&lt;<span class="text-[#38BDF8]">Drydock</span>&gt;gamemodefreezer (85%)&lt;/<span class="text-[#38BDF8]">Drydock</span>&gt;</div>
+                    </div>
+
+                    <div class="p-5 space-y-3">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="font-mono-tech text-[#9CA3AF]">GET /?handler=Probe</span>
+                            <button type="button" id="run-probe-btn" class="btn-primary px-3 py-1.5 font-mono-tech cursor-pointer">
+                                Run Probe
+                            </button>
+                        </div>
+                        <pre id="probe-output" class="p-3 bg-[#0A0B0D] border border-[#22262E] font-mono text-[11px] text-[#9CA3AF] overflow-x-auto whitespace-pre-wrap">Click "Run Probe" to query live SQLite telemetry.</pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 01 // SHIPPED WORK (ALTERNATING EDITORIAL LIST) -->
+    <section id="work" class="py-16 sm:py-20 px-4 sm:px-6 border-b border-[#22262E] scroll-mt-16">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-2 flex items-baseline gap-3 lg:block">
+                <div class="font-mono-tech text-[#38BDF8]">01</div>
+                <h2 class="font-display text-lg font-semibold text-[#F3F4F6] mt-1">Shipped</h2>
+            </div>
+
+            <div class="lg:col-span-10">
+                <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-[#22262E]">
+                    <p class="text-sm text-[#9CA3AF] prose-measure">
+                        Production web apps, API gateways, and native developer tooling.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter projects by category">
+                            <button type="button"
+                                    data-filter-category="All"
+                                    class="filter-tab is-active font-mono-tech px-3 py-1.5 cursor-pointer">
+                                All
+                            </button>
+                            <button type="button"
+                                    data-filter-category="Web Apps"
+                                    class="filter-tab  font-mono-tech px-3 py-1.5 cursor-pointer">
+                                Web Apps
+                            </button>
+                            <button type="button"
+                                    data-filter-category="Tools"
+                                    class="filter-tab  font-mono-tech px-3 py-1.5 cursor-pointer">
+                                Tools
+                            </button>
+                            <button type="button"
+                                    data-filter-category="APIs"
+                                    class="filter-tab  font-mono-tech px-3 py-1.5 cursor-pointer">
+                                APIs
+                            </button>
+                    </div>
+                </div>
+
+                    <div class="divide-y divide-[#22262E]" id="shipped-list">
+                            <article data-project-card
+                                     data-category="Tools"
+                                     class="py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                                <div class="lg:col-span-6 ">
+                                    <div class="aspect-[16/9] w-full schematic-canvas border border-[#22262E] overflow-hidden cursor-pointer"
+                                         data-open-project="1">
+                                        
+    <!-- Tools CLI / Desktop Diagnostic Schematic -->
+    <div class="w-full h-full p-5 sm:p-6 flex flex-col justify-between bg-[#0D0F13]">
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pb-2 border-b border-[#22262E]">
+            <span>TTY // adbbridgegui</span>
+            <span>C#</span>
+        </div>
+
+        <div class="font-mono text-xs space-y-1.5 my-auto py-2">
+            <div class="text-[#9CA3AF]">$ <span class="text-[#F3F4F6]">adbbridgegui --verify</span></div>
+            <div class="text-[#22C55E]">[OK] Runtime initialized (.NET 10)</div>
+            <div class="text-[#38BDF8]">[SYS] Avalonia 12 attached</div>
+            <div class="text-[#9CA3AF]">[OUT] Ready for operator command</div>
+        </div>
+
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pt-2 border-t border-[#22262E]">
+            <span>Release Build</span>
+            <span class="text-[#F3F4F6]">Open spec -&gt;</span>
+        </div>
+    </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="lg:col-span-6  space-y-4">
+                                    <div class="flex items-center gap-3 font-mono-tech text-[#9CA3AF]">
+                                        <span>Tools</span>
+                                            <span class="dev-only">&bull; C#</span>
+                                    </div>
+
+                                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#F3F4F6]">AdbBridgeGui</h3>
+
+                                    <p class="client-only prose-measure text-[#9CA3AF] text-base">
+                                        Linux desktop GUI for managing Android ADB bridges and device actions with explicit confirmation dialogs instead of repetitive terminal commands.
+                                    </p>
+
+                                    <div class="dev-only space-y-4">
+                                        <p class="prose-measure text-[#9CA3AF] text-base">
+                                            Built on net10.0 with Avalonia 12, CommunityToolkit.Mvvm, dedicated Models/Services/ViewModels layers, published linux-x64 binaries, and .deb packaging.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    C#
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    .NET 10
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    Avalonia 12
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    CommunityToolkit.Mvvm
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    Linux
+                                                </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-2 flex flex-wrap items-center gap-5">
+                                        <span class="client-only">
+                                        </span>
+                                        <span class="dev-only">
+                                                <a href="https://github.com/IllYsBuildingIt/AdbBridgeGui" target="_blank" rel="noopener noreferrer"
+                                                   class="btn-primary px-4 py-2 text-xs font-mono-tech inline-flex items-center">
+                                                    View Repo -&gt;
+                                                </a>
+                                        </span>
+                                        <button type="button" data-open-project="1"
+                                                class="font-mono-tech text-[#F3F4F6] hover:text-[#38BDF8] cursor-pointer transition-colors duration-150">
+                                            Details -&gt;
+                                        </button>
+                                        <a class="font-mono-tech text-[#9CA3AF] hover:text-[#F3F4F6] transition-colors duration-150" href="/projects/adbbridgegui">
+                                            /projects/adbbridgegui
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article data-project-card
+                                     data-category="Tools"
+                                     class="py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                                <div class="lg:col-span-6 lg:order-2">
+                                    <div class="aspect-[16/9] w-full schematic-canvas border border-[#22262E] overflow-hidden cursor-pointer"
+                                         data-open-project="2">
+                                        
+    <!-- Tools CLI / Desktop Diagnostic Schematic -->
+    <div class="w-full h-full p-5 sm:p-6 flex flex-col justify-between bg-[#0D0F13]">
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pb-2 border-b border-[#22262E]">
+            <span>TTY // hotspotgui</span>
+            <span>C#</span>
+        </div>
+
+        <div class="font-mono text-xs space-y-1.5 my-auto py-2">
+            <div class="text-[#9CA3AF]">$ <span class="text-[#F3F4F6]">hotspotgui --verify</span></div>
+            <div class="text-[#22C55E]">[OK] Runtime initialized (.NET 10)</div>
+            <div class="text-[#38BDF8]">[SYS] Avalonia 12 attached</div>
+            <div class="text-[#9CA3AF]">[OUT] Ready for operator command</div>
+        </div>
+
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pt-2 border-t border-[#22262E]">
+            <span>Release Build</span>
+            <span class="text-[#F3F4F6]">Open spec -&gt;</span>
+        </div>
+    </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="lg:col-span-6 lg:order-1 space-y-4">
+                                    <div class="flex items-center gap-3 font-mono-tech text-[#9CA3AF]">
+                                        <span>Tools</span>
+                                            <span class="dev-only">&bull; C#</span>
+                                    </div>
+
+                                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#F3F4F6]">HotspotGui</h3>
+
+                                    <p class="client-only prose-measure text-[#9CA3AF] text-base">
+                                        Lightweight Linux desktop utility that discovers local wireless network interfaces and manages access point startup and teardown cleanly.
+                                    </p>
+
+                                    <div class="dev-only space-y-4">
+                                        <p class="prose-measure text-[#9CA3AF] text-base">
+                                            Avalonia 12 desktop app targeting net10.0 that enumerates /sys/class/net wireless interfaces, manages AP child processes with clean teardown, and includes .deb pkg packaging.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    C#
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    .NET 10
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    Avalonia 12
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    Linux Networking
+                                                </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-2 flex flex-wrap items-center gap-5">
+                                        <span class="client-only">
+                                        </span>
+                                        <span class="dev-only">
+                                                <a href="https://github.com/IllYsBuildingIt/HotspotGui" target="_blank" rel="noopener noreferrer"
+                                                   class="btn-primary px-4 py-2 text-xs font-mono-tech inline-flex items-center">
+                                                    View Repo -&gt;
+                                                </a>
+                                        </span>
+                                        <button type="button" data-open-project="2"
+                                                class="font-mono-tech text-[#F3F4F6] hover:text-[#38BDF8] cursor-pointer transition-colors duration-150">
+                                            Details -&gt;
+                                        </button>
+                                        <a class="font-mono-tech text-[#9CA3AF] hover:text-[#F3F4F6] transition-colors duration-150" href="/projects/hotspotgui">
+                                            /projects/hotspotgui
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                            <article data-project-card
+                                     data-category="Tools"
+                                     class="py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+                                <div class="lg:col-span-6 ">
+                                    <div class="aspect-[16/9] w-full schematic-canvas border border-[#22262E] overflow-hidden cursor-pointer"
+                                         data-open-project="3">
+                                        
+    <!-- Tools CLI / Desktop Diagnostic Schematic -->
+    <div class="w-full h-full p-5 sm:p-6 flex flex-col justify-between bg-[#0D0F13]">
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pb-2 border-b border-[#22262E]">
+            <span>TTY // explainer-engine</span>
+            <span>C#</span>
+        </div>
+
+        <div class="font-mono text-xs space-y-1.5 my-auto py-2">
+            <div class="text-[#9CA3AF]">$ <span class="text-[#F3F4F6]">explainer-engine --verify</span></div>
+            <div class="text-[#22C55E]">[OK] Runtime initialized (.NET 10)</div>
+            <div class="text-[#38BDF8]">[SYS] SkiaSharp attached</div>
+            <div class="text-[#9CA3AF]">[OUT] Ready for operator command</div>
+        </div>
+
+        <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF] pt-2 border-t border-[#22262E]">
+            <span>Release Build</span>
+            <span class="text-[#F3F4F6]">Open spec -&gt;</span>
+        </div>
+    </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="lg:col-span-6  space-y-4">
+                                    <div class="flex items-center gap-3 font-mono-tech text-[#9CA3AF]">
+                                        <span>Tools</span>
+                                            <span class="dev-only">&bull; C#</span>
+                                    </div>
+
+                                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#F3F4F6]">ExplainerEngine</h3>
+
+                                    <p class="client-only prose-measure text-[#9CA3AF] text-base">
+                                        Automated C# video generation pipeline that renders programmatic explainer segments, intro/outro sequences, and audio tracks into finished MP4 outputs.
+                                    </p>
+
+                                    <div class="dev-only space-y-4">
+                                        <p class="prose-measure text-[#9CA3AF] text-base">
+                                            Console renderer targeting net10.0 using SkiaSharp 4 and SkiaSharp.NativeAssets.Linux for frame synthesis and MP4 composition.
+                                        </p>
+                                        <div class="flex flex-wrap gap-2">
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    C#
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    .NET 10
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    SkiaSharp
+                                                </span>
+                                                <span class="font-mono-tech px-2 py-1 bg-[#111317] border border-[#22262E] text-[#F3F4F6]">
+                                                    Video Pipeline
+                                                </span>
+                                        </div>
+                                    </div>
+
+                                    <div class="pt-2 flex flex-wrap items-center gap-5">
+                                        <span class="client-only">
+                                        </span>
+                                        <span class="dev-only">
+                                                <a href="https://github.com/IllYsBuildingIt/ExplainerEngine" target="_blank" rel="noopener noreferrer"
+                                                   class="btn-primary px-4 py-2 text-xs font-mono-tech inline-flex items-center">
+                                                    View Repo -&gt;
+                                                </a>
+                                        </span>
+                                        <button type="button" data-open-project="3"
+                                                class="font-mono-tech text-[#F3F4F6] hover:text-[#38BDF8] cursor-pointer transition-colors duration-150">
+                                            Details -&gt;
+                                        </button>
+                                        <a class="font-mono-tech text-[#9CA3AF] hover:text-[#F3F4F6] transition-colors duration-150" href="/projects/explainer-engine">
+                                            /projects/explainer-engine
+                                        </a>
+                                    </div>
+                                </div>
+                            </article>
+                    </div>
+                    <div id="shipped-empty-state" class="hidden py-12 text-sm text-[#9CA3AF] font-mono-tech">
+                        No shipped builds match that category.
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 02 // ACTIVE DRYDOCK STRIP -->
+    <section id="drydock" class="py-14 px-4 sm:px-6 border-b border-[#22262E]">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-2 flex items-baseline gap-3 lg:block">
+                <div class="font-mono-tech text-[#38BDF8]">02</div>
+                <h2 class="font-display text-lg font-semibold text-[#F3F4F6] mt-1">In Drydock</h2>
+            </div>
+
+            <div class="lg:col-span-10">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                            <article data-open-project="4"
+                                     class="bg-[#111317] border border-[#22262E] hover:border-[#38BDF8] transition-colors duration-150 p-6 cursor-pointer flex flex-col justify-between gap-5">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF]">
+                                        <span>Tools</span>
+                                        <span class="text-[#38BDF8]">C#</span>
+                                    </div>
+                                    <h3 class="font-display text-xl font-bold text-[#F3F4F6]">GameModeFreezer (MGRSGDF)</h3>
+                                    <p class="client-only text-sm text-[#9CA3AF]">Standalone, ad-free Android game optimizer that freezes background apps and renders low-overhead FPS and thermal overlays without requiring an external Shizuku app.</p>
+                                    <p class="dev-only text-sm text-[#9CA3AF]">v1.0.0 shipped on net10.0-android &#x2B; pure-Java UID-2000 ShellUserService and Wireless ADB TLS 1.3 pairing; active 85% drydock work adds PlaytimeStatsStore, WellbeingLockActivity, FloatingMiniLauncher, and CrosshairAndDimView.</p>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between font-mono-tech">
+                                        <span class="text-[#9CA3AF]">Progress</span>
+                                        <span class="text-[#38BDF8]">85%</span>
+                                    </div>
+                                    <div class="tick-meter">
+                                        <div class="tick-meter-fill" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                            </article>
+                            <article data-open-project="5"
+                                     class="bg-[#111317] border border-[#22262E] hover:border-[#38BDF8] transition-colors duration-150 p-6 cursor-pointer flex flex-col justify-between gap-5">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF]">
+                                        <span>Web Apps</span>
+                                        <span class="text-[#38BDF8]">C#</span>
+                                    </div>
+                                    <h3 class="font-display text-xl font-bold text-[#F3F4F6]">PortfolioSite</h3>
+                                    <p class="client-only text-sm text-[#9CA3AF]">Personal developer portfolio web application presenting engineering skills, project case studies, and direct contact details.</p>
+                                    <p class="dev-only text-sm text-[#9CA3AF]">ASP.NET Core Blazor Web App targeting net10.0 with Hero, About, Skills, and Orb layout components wired; Projects showcase and Contact form content in progress.</p>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between font-mono-tech">
+                                        <span class="text-[#9CA3AF]">Progress</span>
+                                        <span class="text-[#38BDF8]">50%</span>
+                                    </div>
+                                    <div class="tick-meter">
+                                        <div class="tick-meter-fill" style="width: 50%"></div>
+                                    </div>
+                                </div>
+                            </article>
+                            <article data-open-project="6"
+                                     class="bg-[#111317] border border-[#22262E] hover:border-[#38BDF8] transition-colors duration-150 p-6 cursor-pointer flex flex-col justify-between gap-5">
+                                <div class="space-y-2.5">
+                                    <div class="flex items-center justify-between font-mono-tech text-[#9CA3AF]">
+                                        <span>Tools</span>
+                                        <span class="text-[#38BDF8]">C#</span>
+                                    </div>
+                                    <h3 class="font-display text-xl font-bold text-[#F3F4F6]">Berth</h3>
+                                    <p class="client-only text-sm text-[#9CA3AF]">Phone-to-desktop docking system that brings Android apps and device controls onto Linux Wayland windows with session-scoped settings recovery.</p>
+                                    <p class="dev-only text-sm text-[#9CA3AF]">Multi-project C#/.NET 10 solution (Berth.Core, Berth.Protocol, Berth.Media, Berth.Host, Berth.Cli, Berth.Droid, Berth.Terminal) with Phase 0 verified on device, 14/14 unit tests passing, and Phase 1 UI drawers started.</p>
+                                </div>
+
+                                <div class="space-y-2">
+                                    <div class="flex items-center justify-between font-mono-tech">
+                                        <span class="text-[#9CA3AF]">Progress</span>
+                                        <span class="text-[#38BDF8]">35%</span>
+                                    </div>
+                                    <div class="tick-meter">
+                                        <div class="tick-meter-fill" style="width: 35%"></div>
+                                    </div>
+                                </div>
+                            </article>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 03 // SERVICES LEDGER -->
+    <section id="services" class="py-16 sm:py-20 px-4 sm:px-6 border-b border-[#22262E] scroll-mt-16">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-2 flex items-baseline gap-3 lg:block">
+                <div class="font-mono-tech text-[#38BDF8]">03</div>
+                <h2 class="font-display text-lg font-semibold text-[#F3F4F6] mt-1">Services</h2>
+            </div>
+
+            <div class="lg:col-span-10 divide-y divide-[#22262E] border-t border-[#22262E]">
+                    <div class="py-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                        <div class="md:col-span-5 space-y-1.5">
+                            <h3 class="font-display text-xl font-semibold text-[#F3F4F6]">Full-Stack .NET Web Application</h3>
+                            <div class="font-mono-tech text-[#38BDF8]">FROM $350</div>
+                        </div>
+
+                        <div class="md:col-span-7 flex flex-col sm:flex-row sm:items-start justify-between gap-5">
+                            <div class="space-y-2">
+                                <p class="prose-measure text-[#9CA3AF] text-base">Server-rendered Razor Pages or Blazor business software with authentication, admin workflows, SQL database schema, and production deployment setup.</p>
+                                <div class="dev-only font-mono-tech text-[#9CA3AF]">
+                                    Includes: Git repo + automated migrations + setup docs
+                                </div>
+                            </div>
+                            <button type="button"
+                                    data-commission-service="Full-Stack .NET Web Application"
+                                    data-commission-price="FROM $350"
+                                    class="btn-secondary shrink-0 px-3.5 py-2 font-mono-tech cursor-pointer">
+                                Commission -&gt;
+                            </button>
+                        </div>
+                    </div>
+                    <div class="py-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                        <div class="md:col-span-5 space-y-1.5">
+                            <h3 class="font-display text-xl font-semibold text-[#F3F4F6]">REST API &amp; Backend Service</h3>
+                            <div class="font-mono-tech text-[#38BDF8]">FROM $250</div>
+                        </div>
+
+                        <div class="md:col-span-7 flex flex-col sm:flex-row sm:items-start justify-between gap-5">
+                            <div class="space-y-2">
+                                <p class="prose-measure text-[#9CA3AF] text-base">ASP.NET Core APIs with EF Core data access, background job workers, webhook verification, caching, and OpenAPI documentation.</p>
+                                <div class="dev-only font-mono-tech text-[#9CA3AF]">
+                                    Includes: Git repo + automated migrations + setup docs
+                                </div>
+                            </div>
+                            <button type="button"
+                                    data-commission-service="REST API &amp; Backend Service"
+                                    data-commission-price="FROM $250"
+                                    class="btn-secondary shrink-0 px-3.5 py-2 font-mono-tech cursor-pointer">
+                                Commission -&gt;
+                            </button>
+                        </div>
+                    </div>
+                    <div class="py-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-start">
+                        <div class="md:col-span-5 space-y-1.5">
+                            <h3 class="font-display text-xl font-semibold text-[#F3F4F6]">Desktop, CLI Tooling &amp; Legacy Rescue</h3>
+                            <div class="font-mono-tech text-[#38BDF8]">FROM $150</div>
+                        </div>
+
+                        <div class="md:col-span-7 flex flex-col sm:flex-row sm:items-start justify-between gap-5">
+                            <div class="space-y-2">
+                                <p class="prose-measure text-[#9CA3AF] text-base">Avalonia desktop tools, developer CLIs, .NET version upgrades, query bottleneck fixes, and targeted codebase stabilization.</p>
+                                <div class="dev-only font-mono-tech text-[#9CA3AF]">
+                                    Includes: Git repo + automated migrations + setup docs
+                                </div>
+                            </div>
+                            <button type="button"
+                                    data-commission-service="Desktop, CLI Tooling &amp; Legacy Rescue"
+                                    data-commission-price="FROM $150"
+                                    class="btn-secondary shrink-0 px-3.5 py-2 font-mono-tech cursor-pointer">
+                                Commission -&gt;
+                            </button>
+                        </div>
+                    </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 04 // COMMISSION A BUILD -->
+    <section id="commission" class="py-16 sm:py-24 px-4 sm:px-6 scroll-mt-16">
+        <div class="max-w-[1200px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <div class="lg:col-span-2 flex items-baseline gap-3 lg:block">
+                <div class="font-mono-tech text-[#38BDF8]">04</div>
+                <h2 class="font-display text-lg font-semibold text-[#F3F4F6] mt-1">Contact</h2>
+            </div>
+
+            <div class="lg:col-span-10 grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <div class="lg:col-span-5 space-y-6">
+                    <h3 class="font-display text-2xl sm:text-3xl font-bold text-[#F3F4F6]">Commission a Build</h3>
+
+                    <p class="prose-measure text-[#9CA3AF] text-base">
+                        Independent C# and .NET engineering studio operated by Kelenna Kennedy Okere (@IllYsBuildingIt). Every engagement includes clean repository structure, automated builds, and direct technical handoff.
+                    </p>
+
+                    <div class="pt-4 border-t border-[#22262E] space-y-3">
+                        <div class="font-mono-tech text-[#9CA3AF]">Direct Links</div>
+                        <div class="flex flex-wrap gap-5 font-mono-tech">
+                                <a href="https://github.com/IllYsBuildingIt" target="_blank" rel="noopener noreferrer" class="text-[#F3F4F6] hover:text-[#38BDF8] transition-colors duration-150">GitHub -&gt;</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7">
+                    <div id="commission-form-wrapper" class="panel-surface p-6 sm:p-8">
+                        <!-- Dynamic Selected Scope Preview -->
+                        <div id="selected-scope-preview" class="mb-5 p-3.5 bg-[#0A0B0D] border border-[#22262E] flex items-center justify-between gap-4 flex-wrap">
+                            <div>
+                                <div class="font-mono-tech text-[#9CA3AF]">Selected Scope</div>
+                                <div id="selected-scope-title" class="text-sm font-medium text-[#F3F4F6]">
+                                    Full-Stack .NET Web Application
+                                </div>
+                            </div>
+                            <span id="selected-scope-rate" class="font-mono-tech text-[#38BDF8]">
+                                FROM $350
+                            </span>
+                        </div>
+
+                        <form id="commission-form" method="post" class="space-y-4" action="/?handler=Commission">
+                            <div id="commission-error" class="hidden p-3 bg-[#0A0B0D] border border-rose-500/60 text-rose-300 text-sm"></div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block font-mono-tech text-[#9CA3AF] mb-1.5" for="Commission_SenderName">Name</label>
+                                    <input class="ship-input" placeholder="Ada Lovelace" required type="text" data-val="true" data-val-maxlength="The field SenderName must be a string or array type with a maximum length of &#x27;120&#x27;." data-val-maxlength-max="120" data-val-required="Your name is required." id="Commission_SenderName" maxlength="120" name="Commission.SenderName" value="" />
+                                </div>
+                                <div>
+                                    <label class="block font-mono-tech text-[#9CA3AF] mb-1.5" for="Commission_SenderEmail">Email</label>
+                                    <input type="email" class="ship-input" placeholder="ada@company.io" required data-val="true" data-val-email="Enter a valid email address." data-val-maxlength="The field SenderEmail must be a string or array type with a maximum length of &#x27;200&#x27;." data-val-maxlength-max="200" data-val-required="A valid email address is required." id="Commission_SenderEmail" maxlength="200" name="Commission.SenderEmail" value="" />
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block font-mono-tech text-[#9CA3AF] mb-1.5" for="Commission_ServiceType">Service</label>
+                                    <select class="ship-input" required data-val="true" data-val-maxlength="The field ServiceType must be a string or array type with a maximum length of &#x27;120&#x27;." data-val-maxlength-max="120" data-val-required="Please select a service." id="Commission_ServiceType" name="Commission.ServiceType">
+                                            <option value="Full-Stack .NET Web Application" data-rate="FROM $350">Full-Stack .NET Web Application (FROM $350)</option>
+                                            <option value="REST API &amp; Backend Service" data-rate="FROM $250">REST API &amp; Backend Service (FROM $250)</option>
+                                            <option value="Desktop, CLI Tooling &amp; Legacy Rescue" data-rate="FROM $150">Desktop, CLI Tooling &amp; Legacy Rescue (FROM $150)</option>
+                                        <option value="Custom Architecture / Other" data-rate="CUSTOM">Custom Architecture / Other</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block font-mono-tech text-[#9CA3AF] mb-1.5" for="Commission_BudgetRange">Budget Range</label>
+                                    <select class="ship-input" required data-val="true" data-val-maxlength="The field BudgetRange must be a string or array type with a maximum length of &#x27;80&#x27;." data-val-maxlength-max="80" data-val-required="Please select a budget range." id="Commission_BudgetRange" name="Commission.BudgetRange">
+                                        <option value="$150 - $350">$150 - $350</option>
+                                        <option value="$350 - $750">$350 - $750</option>
+                                        <option value="$750 - $1,500">$750 - $1,500</option>
+                                        <option value="$1,500&#x2B;">$1,500+</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block font-mono-tech text-[#9CA3AF] mb-1.5" for="Commission_Brief">Project Brief</label>
+                                <textarea rows="4" class="ship-input" placeholder="Scope, target deadline, and any existing codebase details..." required data-val="true" data-val-maxlength="The field Brief must be a string or array type with a maximum length of &#x27;4000&#x27;." data-val-maxlength-max="4000" data-val-minlength="Please write at least 10 characters." data-val-minlength-min="10" data-val-required="Tell us a little about what you&#x27;re building." id="Commission_Brief" maxlength="4000" name="Commission.Brief">
+</textarea>
+                            </div>
+
+                            <div class="pt-2 flex items-center justify-between gap-4 flex-wrap">
+                                <span class="font-mono-tech text-[#9CA3AF]">Creates a tracked build ticket</span>
+                                <button type="submit" id="commission-submit-btn" class="btn-primary px-5 py-2.5 text-sm cursor-pointer">
+                                    Submit Build Ticket
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <!-- Monochrome Engineering Spec Sheet Build Ticket -->
+                    <div id="ticket-receipt" class="hidden bg-[#111317] border border-[#22262E]">
+                        <div class="px-6 py-4 border-b border-[#22262E] flex items-center justify-between gap-4 flex-wrap">
+                            <div>
+                                <div class="font-mono-tech text-[#9CA3AF]">SHIPSHARP // BUILD TICKET</div>
+                                <div id="receipt-ticket-code" class="font-mono text-xl font-semibold text-[#F3F4F6] mt-0.5">#SHP-001</div>
+                            </div>
+                            <span id="receipt-status" class="font-mono-tech px-2.5 py-1 border border-[#22262E] bg-[#0A0B0D] text-[#22C55E]">
+                                QUEUED FOR REVIEW
+                            </span>
+                        </div>
+
+                        <dl class="divide-y divide-[#22262E] font-mono text-xs">
+                            <div class="px-6 py-3 grid grid-cols-3 gap-4">
+                                <dt class="text-[#9CA3AF] uppercase">Timestamp</dt>
+                                <dd id="receipt-timestamp" class="col-span-2 text-[#F3F4F6]"></dd>
+                            </div>
+                            <div class="px-6 py-3 grid grid-cols-3 gap-4">
+                                <dt class="text-[#9CA3AF] uppercase">Client</dt>
+                                <dd id="receipt-sender" class="col-span-2 text-[#F3F4F6]"></dd>
+                            </div>
+                            <div class="px-6 py-3 grid grid-cols-3 gap-4">
+                                <dt class="text-[#9CA3AF] uppercase">Service</dt>
+                                <dd id="receipt-service" class="col-span-2 text-[#38BDF8]"></dd>
+                            </div>
+                            <div class="px-6 py-3 grid grid-cols-3 gap-4">
+                                <dt class="text-[#9CA3AF] uppercase">Budget</dt>
+                                <dd id="receipt-budget" class="col-span-2 text-[#F3F4F6]"></dd>
+                            </div>
+                            <div class="px-6 py-4 space-y-1.5">
+                                <dt class="text-[#9CA3AF] uppercase">Brief</dt>
+                                <dd id="receipt-brief" class="font-sans text-sm text-[#F3F4F6] whitespace-pre-line"></dd>
+                            </div>
+                        </dl>
+
+                        <div class="px-6 py-4 border-t border-[#22262E] flex items-center justify-between">
+                            <span class="font-mono-tech text-[#9CA3AF]">Saved to studio inbox</span>
+                            <button type="button" id="ticket-reset-btn" class="btn-secondary px-3 py-1.5 font-mono-tech cursor-pointer">
+                                New Ticket
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="border-t border-[#22262E] bg-[#0A0B0D] py-6 px-4 sm:px-6">
+    <div class="max-w-[1200px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-[#9CA3AF]">
+        <div class="flex items-center gap-3">
+            <span>&copy; 2026 ShipSharp</span>
+            <span class="text-[#22262E]" aria-hidden="true">/</span>
+            <span id="visitor-counter" class="font-mono-tech text-[#9CA3AF]" title="Unique visitors">
+                0 visitors
+            </span>
+        </div>
+        <div class="flex items-center gap-6 font-mono-tech">
+                <a href="https://github.com/IllYsBuildingIt" target="_blank" rel="noopener noreferrer" class="hover:text-[#F3F4F6] transition-colors duration-150">GitHub</a>
+            
+        </div>
+    </div>
+</footer>
+
+<!-- Project Detail Modal -->
+<div id="project-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-[#0A0B0D]/90" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-[#111317] border border-[#22262E] max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+        <div class="aspect-[16/9] w-full border-b border-[#22262E] relative overflow-hidden bg-[#0A0B0D]">
+            <div id="modal-thumb-container" class="w-full h-full"></div>
+            <button type="button" data-close-modal aria-label="Close modal"
+                    class="absolute top-3 right-3 px-2.5 py-1 bg-[#0A0B0D] border border-[#22262E] text-[#9CA3AF] hover:text-[#F3F4F6] font-mono-tech cursor-pointer">
+                ESC [X]
+            </button>
+        </div>
+
+        <div class="p-6 sm:p-8 space-y-5">
+            <div class="flex items-center gap-3 font-mono-tech">
+                <span id="modal-category" class="px-2 py-1 bg-[#0A0B0D] border border-[#22262E] text-[#F3F4F6]"></span>
+                <span id="modal-status" class="px-2 py-1 border border-[#22262E]"></span>
+            </div>
+
+            <h3 id="modal-title" class="font-display text-2xl sm:text-3xl font-bold text-[#F3F4F6]"></h3>
+
+            <div class="divide-y divide-[#22262E] border border-[#22262E] bg-[#0A0B0D]">
+                <div class="p-4">
+                    <div class="font-mono-tech text-[#9CA3AF] mb-1">Outcome</div>
+                    <p id="modal-client-summary" class="text-sm text-[#F3F4F6] leading-relaxed"></p>
+                </div>
+
+                <div class="p-4">
+                    <div class="font-mono-tech text-[#9CA3AF] mb-1">Architecture</div>
+                    <p id="modal-dev-notes" class="text-sm text-[#9CA3AF] leading-relaxed"></p>
+                </div>
+            </div>
+
+            <div id="modal-tech-stack" class="flex flex-wrap gap-2"></div>
+
+            <div class="pt-4 border-t border-[#22262E] flex items-center justify-between gap-3 flex-wrap">
+                <div class="flex items-center gap-3">
+                    <a id="modal-demo-link" href="#" target="_blank" rel="noopener noreferrer"
+                       class="btn-primary px-4 py-2 text-xs">Live Demo</a>
+                    <a id="modal-repo-link" href="#" target="_blank" rel="noopener noreferrer"
+                       class="btn-secondary px-4 py-2 font-mono-tech">View Repo -&gt;</a>
+                </div>
+                <a id="modal-page-link" href="#" class="font-mono-tech text-[#38BDF8] hover:underline">
+                    Full Spec Page -&gt;
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script id="projects-json-data" type="application/json">[{"id":1,"slug":"adbbridgegui","title":"AdbBridgeGui","clientSummary":"Linux desktop GUI for managing Android ADB bridges and device actions with explicit confirmation dialogs instead of repetitive terminal commands.","devArchitectureNotes":"Built on net10.0 with Avalonia 12, CommunityToolkit.Mvvm, dedicated Models/Services/ViewModels layers, published linux-x64 binaries, and .deb packaging.","category":"Tools","techStack":["C#",".NET 10","Avalonia 12","CommunityToolkit.Mvvm","Linux"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/AdbBridgeGui","primaryLanguage":"C#","starsCount":0,"isInDrydock":false,"drydockProgress":100},{"id":2,"slug":"hotspotgui","title":"HotspotGui","clientSummary":"Lightweight Linux desktop utility that discovers local wireless network interfaces and manages access point startup and teardown cleanly.","devArchitectureNotes":"Avalonia 12 desktop app targeting net10.0 that enumerates /sys/class/net wireless interfaces, manages AP child processes with clean teardown, and includes .deb pkg packaging.","category":"Tools","techStack":["C#",".NET 10","Avalonia 12","Linux Networking"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/HotspotGui","primaryLanguage":"C#","starsCount":0,"isInDrydock":false,"drydockProgress":100},{"id":3,"slug":"explainer-engine","title":"ExplainerEngine","clientSummary":"Automated C# video generation pipeline that renders programmatic explainer segments, intro/outro sequences, and audio tracks into finished MP4 outputs.","devArchitectureNotes":"Console renderer targeting net10.0 using SkiaSharp 4 and SkiaSharp.NativeAssets.Linux for frame synthesis and MP4 composition.","category":"Tools","techStack":["C#",".NET 10","SkiaSharp","Video Pipeline"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/ExplainerEngine","primaryLanguage":"C#","starsCount":0,"isInDrydock":false,"drydockProgress":100},{"id":4,"slug":"gamemodefreezer","title":"GameModeFreezer (MGRSGDF)","clientSummary":"Standalone, ad-free Android game optimizer that freezes background apps and renders low-overhead FPS and thermal overlays without requiring an external Shizuku app.","devArchitectureNotes":"v1.0.0 shipped on net10.0-android \u002B pure-Java UID-2000 ShellUserService and Wireless ADB TLS 1.3 pairing; active 85% drydock work adds PlaytimeStatsStore, WellbeingLockActivity, FloatingMiniLauncher, and CrosshairAndDimView.","category":"Tools","techStack":["C#",".NET 10 Android","Java","Wireless ADB","Material 3"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/mgrsgdf","primaryLanguage":"C#","starsCount":0,"isInDrydock":true,"drydockProgress":85},{"id":5,"slug":"portfoliosite","title":"PortfolioSite","clientSummary":"Personal developer portfolio web application presenting engineering skills, project case studies, and direct contact details.","devArchitectureNotes":"ASP.NET Core Blazor Web App targeting net10.0 with Hero, About, Skills, and Orb layout components wired; Projects showcase and Contact form content in progress.","category":"Web Apps","techStack":["C#",".NET 10","ASP.NET Core","Blazor"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/PortfolioSite","primaryLanguage":"C#","starsCount":0,"isInDrydock":true,"drydockProgress":50},{"id":6,"slug":"berth","title":"Berth","clientSummary":"Phone-to-desktop docking system that brings Android apps and device controls onto Linux Wayland windows with session-scoped settings recovery.","devArchitectureNotes":"Multi-project C#/.NET 10 solution (Berth.Core, Berth.Protocol, Berth.Media, Berth.Host, Berth.Cli, Berth.Droid, Berth.Terminal) with Phase 0 verified on device, 14/14 unit tests passing, and Phase 1 UI drawers started.","category":"Tools","techStack":["C#",".NET 10","Wayland","Avalonia","FFmpeg.AutoGen","Android 14"],"thumbnailUrl":null,"liveDemoUrl":null,"gitHubUrl":"https://github.com/IllYsBuildingIt/Berth","primaryLanguage":"C#","starsCount":0,"isInDrydock":true,"drydockProgress":35}]</script>
+
+
+    <script src="/js/site.js"></script>
+    
+</body>
+</html>
